@@ -25,3 +25,6 @@ desktop/.cache/
 
 # Local signing / notarization secrets
 desktop/.env.apple-notarize.local
+
+# Test tooling
+.pytest_cache/
